@@ -8,7 +8,7 @@ enableRobotsTXT = true
 [module]
   [module.hugoVersion]
     extended = true
-    min = '0.164.0'
+    min = '0.173.1'
   [[module.imports]]
     path = "github.com/italypaleale/hugo-assets"
 
@@ -47,7 +47,8 @@ enableRobotsTXT = true
 [taxonomies]
 
 # Output HTML and Markdown for AI agents
+# "notfound" is the theme's markdown 404 body, published at /404.md
 [outputs]
-  home    = ["html", "markdown"]
+  home    = ["html", "markdown", "notfound"]
   section = ["html", "markdown"]
   page    = ["html", "markdown"]
